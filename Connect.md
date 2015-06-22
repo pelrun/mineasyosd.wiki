@@ -12,4 +12,4 @@ Power both devices by connecting +5V/GND to a regulated power source e.g. a 5V B
 
 Connection overview:
 
-![http://mineasyosd.googlecode.com/svn/wiki/images/Connections.jpg](http://mineasyosd.googlecode.com/svn/wiki/images/Connections.jpg)
+![https://raw.githubusercontent.com/wiki/pelrun/mineasyosd/Connections.jpg](https://raw.githubusercontent.com/wiki/pelrun/mineasyosd/Connections.jpg)
