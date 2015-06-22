@@ -9,10 +9,6 @@ A good entry point for how to flash the code is here: http://code.google.com/p/a
 
 But don't use their hex file of course, but compile the right one for minEASYOSD.
 
-The code is here:
-
-http://code.google.com/p/mineasyosd/source/checkout
-
 You have to configure 3 things in the file OSD\_Config.h before compiling the code:
 
 Choose the baud rate your GPS is using by changing the following line
