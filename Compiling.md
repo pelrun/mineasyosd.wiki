@@ -1,9 +1,12 @@
 # How to compile and flash the code #
 
-
 How to compile and flash arduino code is documented many times on the web.
 
 A good entry point for how to start with arduino and to compile the code is here: http://arduino.cc/en/Guide/HomePage
+
+This version of minEASYOSD is compatible with the latest Arduino 1.6.5. You will need to copy everything from the libraries/ folder in this repository to your Arduino library directory, and select "Arduino Mini" as the board to compile for in the Arduino IDE.
+
+You can upload the code to the MinimOSD directly from the Arduino IDE, or you can "Export compiled binary" and update the firmware using the created .hex file in the OSD config tool.
 
 A good entry point for how to flash the code is here: http://code.google.com/p/arducam-osd/wiki/Cfg_Update_Firmware
 
