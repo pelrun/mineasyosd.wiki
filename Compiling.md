@@ -13,21 +13,21 @@ You have to configure 3 things in the file OSD\_Config.h before compiling the co
 
 Choose the baud rate your GPS is using by changing the following line
 
-#define GPS\_BAUD\_RATE			9600
+    #define GPS\_BAUD\_RATE			9600
 
 Chose the correct format your GPS is using by commenting / uncommenting the following lines
 
 UBX is default and tested already:
 
-#define GPS\_PROTOCOL\_UBX
+    #define GPS\_PROTOCOL\_UBX
 
 NMEA is currently untested:
 
-//#define GPS\_PROTOCOL\_NMEA
+    //#define GPS\_PROTOCOL\_NMEA
 
 Chose if you like the radar panel by commenting / uncommenting the following line
 
-#define SHOW\_RADAR
+    #define SHOW\_RADAR
 
 
 And use the 'OSD Config Tool' from my code section trunk/Tools, it's the same as of my other project minOPOSD.
